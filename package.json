@@ -1,0 +1,14 @@
+{
+  "name": "mongol-khuvtsas-spa",
+  "version": "1.0.0",
+  "description": "Mongolian traditional clothing - introduction and online shop SPA",
+  "scripts": {
+    "sass": "sass --load-path=node_modules src/scss/main.scss src/css/main.css",
+    "sass:watch": "sass --watch --load-path=node_modules src/scss/main.scss src/css/main.css"
+  },
+  "dependencies": {
+    "@fortawesome/fontawesome-free": "^6.5.0",
+    "bulma": "^1.0.0",
+    "sass": "^1.70.0"
+  }
+}
